@@ -55,7 +55,8 @@ abstract class CargoBuild @Inject constructor(private val execOps: ExecOperation
         abis.get().forEach { (abi, triple) ->
             val key = triple.replace('-', '_')
             val upper = key.uppercase()
-            val linker = File(toolchain, "$triple${minSdk.get()}-clang").path
+            val ndkTriple = triple.replace("armv7-linux-androideabi", "armv7a-linux-androideabi")
+            val linker = File(toolchain, "$ndkTriple${minSdk.get()}-clang").path
             val env = mapOf(
                 "ANDROID_NDK_HOME" to ndkHome.get(),
                 "CARGO_BUILD_JOBS" to "2",
@@ -82,7 +83,11 @@ abstract class CargoBuild @Inject constructor(private val execOps: ExecOperation
 val ndkVersionName = "28.2.13676358"
 val ndkHomeDefault: String = System.getenv("ANDROID_NDK_HOME")
     ?: File(System.getenv("ANDROID_HOME") ?: System.getenv("ANDROID_SDK_ROOT") ?: "", "ndk/$ndkVersionName").path
-val rustAbis = mapOf("arm64-v8a" to "aarch64-linux-android", "x86_64" to "x86_64-linux-android")
+val rustAbis = mapOf(
+    "arm64-v8a" to "aarch64-linux-android",
+    "armeabi-v7a" to "armv7-linux-androideabi",
+    "x86_64" to "x86_64-linux-android",
+)
 val nativeProjectDir = rootProject.layout.projectDirectory.dir("native")
 val rustJniDir = layout.buildDirectory.dir("generated/rustJniLibs")
 
@@ -135,6 +140,9 @@ android {
         targetSdk = 37
         versionCode = 2
         versionName = "0.1.35-alpha"
+        ndk {
+            abiFilters.addAll(rustAbis.keys)
+        }
     }
 
     signingConfigs {
