@@ -1,0 +1,16 @@
+/native/target/
+/build/
+/app/build/
+/.gradle/
+/.kotlin/
+/local.properties
+/app/release/
+*.jks
+*.keystore
+.idea/
+*.iml
+*.apk
+*.aab
+/app/.cxx/
+/.cxx/
+.DS_Store

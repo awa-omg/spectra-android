@@ -1,0 +1,17 @@
+Spectra es una app para curar imágenes que comparte pines por I2P, una red anónima. No hay servidores ni cuentas. Tu biblioteca vive en este teléfono, y otras personas llegan a tu nodo a través de I2P.
+
+Qué puedes hacer:
+- Guardar fotos y organizarlas en tableros.
+- Explorar pines públicos de otras personas que usan Spectra: mezclados, recientes, antiguos, o según su relación con tus etiquetas.
+- Guardar el pin de alguien en tu biblioteca con tu propio título, tus etiquetas y tu tablero.
+- Seguir a las personas que te gustan, y compartir tableros o imágenes públicamente, con amigos, o solo contigo.
+- Marcar imágenes sensibles para que queden difuminadas hasta que decidas verlas.
+
+Privacidad:
+- Tu nodo funciona en este teléfono. La app solo llega a la red a través de tu router I2P.
+- Puedes quitar la ubicación y los datos de la cámara de las fotos al importarlas.
+- Tus claves pueden protegerse con una frase de paso.
+- Spectra no incluye servicios de Google, analítica ni publicidad.
+
+Lo que necesitas:
+- Un router I2P con su puente SAM activado, en este teléfono o en una computadora de confianza. Sin router, tu biblioteca sigue funcionando sin conexión, pero no verás los pines de otras personas.

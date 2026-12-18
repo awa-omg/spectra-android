@@ -1,0 +1,1 @@
+First Android build of Spectra 0.1.35-alpha: your library, boards, discovery over I2P, saving pins, uploads, peers and settings.

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="board_items">
+        <item quantity="one">%d image</item>
+        <item quantity="other">%d images</item>
+    </plurals>
+    <plurals name="hidden_pins">
+        <item quantity="one">%d épingle masquée par votre liste sensible</item>
+        <item quantity="other">%d épingles masquées par votre liste sensible</item>
+    </plurals>
+    <plurals name="upload_count">
+        <item quantity="one">Importer %d photo</item>
+        <item quantity="other">Importer %d photos</item>
+    </plurals>
+    <plurals name="hop_count">
+        <item quantity="one">%d saut</item>
+        <item quantity="other">%d sauts</item>
+    </plurals>
+</resources>
